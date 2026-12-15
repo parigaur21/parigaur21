@@ -8,8 +8,3 @@ Aspiring <span style="color:#58a6ff;"><b>Cloud & DevOps Engineer</b></span> |
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?lines=Cloud+%26+DevOps+Engineer;Full+Stack+Web+Developer;DSA+Learner;Always+Learning+New+Technologies&center=true&width=500&height=45">
 </p>
-
----
-
-
----
